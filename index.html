@@ -1,10 +1,268 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benjor · loja de skate de rua</title>
+  <meta name="description" content="Benjor: shapes, tênis e roupa pra quem anda de skate de verdade. Projeto autoral de estudo de webdesign e front-end.">
+  <meta name="theme-color" content="#e6cffa">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Bungee+Shade&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
+  <a class="pular-link" href="#conteudo">Pular para o conteúdo</a>
 
+  <header class="topo">
+    <div class="container topo__barra">
+      <a class="logo" href="#" aria-label="Benjor, página inicial">Benjor</a>
+
+      <button class="topo__menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="visualmente-oculto">Abrir menu</span>
+        <span class="topo__menu-icone" aria-hidden="true"></span>
+      </button>
+
+      <nav class="topo__nav" id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="#colecao">Coleção</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button class="botao botao--escuro topo__sacola" type="button" data-abrir-sacola>
+        Sacola (<span data-contador-sacola>0</span>)
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="container hero__grade">
+        <div class="hero__texto">
+          <p class="sobretitulo">Poggers de mais · skate de rua</p>
+          <h1 class="hero__titulo" id="hero-titulo">Todo dia é dia de andar de skate.</h1>
+          <p class="hero__descricao">Shapes, tênis e roupa pra quem anda de verdade. Coleção New Normal já no pico.</p>
+          <div class="hero__acoes">
+            <a class="botao botao--escuro" href="#colecao">Ver a coleção</a>
+            <a class="botao botao--contorno" href="#lookbook">Lookbook</a>
+          </div>
+        </div>
+
+        <div class="hero__composicao">
+          <img
+            class="hero__foto"
+            src="assets/img/hero-manobra-960.webp"
+            srcset="assets/img/hero-manobra-480.webp 480w, assets/img/hero-manobra-960.webp 960w"
+            sizes="(min-width: 1024px) 360px, 70vw"
+            width="960" height="1280"
+            alt="Skatista de chapéu e moletom azul fazendo uma manobra no ar, embaixo de um viaduto"
+            fetchpriority="high">
+          <span class="bloco bloco--amarelo" aria-hidden="true"></span>
+          <span class="bloco bloco--vermelho" aria-hidden="true"></span>
+          <span class="bloco bloco--verde" aria-hidden="true"></span>
+          <span class="bloco bloco--azul" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coleção -->
+    <section class="colecao" id="colecao" aria-labelledby="colecao-titulo">
+      <div class="container">
+        <div class="secao__cabecalho">
+          <h2 class="secao__titulo" id="colecao-titulo">Coleção New Normal</h2>
+          <a class="link-seta" href="#lookbook">Ver tudo <span aria-hidden="true">→</span></a>
+        </div>
+
+        <ul class="produtos">
+          <li>
+            <article class="produto" data-produto="shape-rua" data-nome="Shape Rua 8.25" data-preco="289"
+                     data-detalhe="Maple canadense, 7 lâminas, concave médio. Medida 8.25 × 31.9 pol. Lixa não inclusa.">
+              <img class="produto__foto" src="assets/img/shape-rua-480.webp"
+                   srcset="assets/img/shape-rua-480.webp 480w, assets/img/shape-rua-960.webp 960w"
+                   sizes="(min-width: 1024px) 282px, (min-width: 768px) 45vw, 90vw"
+                   width="480" height="600" loading="lazy"
+                   alt="Pessoa de calça bege andando com um shape vermelho na mão">
+              <div class="produto__info">
+                <p class="produto__colecao">New Normal</p>
+                <h3 class="produto__nome">Shape Rua 8.25</h3>
+                <p class="produto__detalhe">Maple canadense, 7 lâminas.</p>
+                <div class="produto__rodape">
+                  <p class="produto__preco">R$ 289</p>
+                  <button class="botao botao--roxo" type="button" data-ver-peca>Ver peça<span class="visualmente-oculto">: Shape Rua 8.25</span></button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="produto" data-produto="tenis-manobra" data-nome="Tênis Manobra" data-preco="349"
+                     data-detalhe="Sola vulcanizada, cano baixo, biqueira reforçada em camurça. Numeração do 36 ao 44.">
+              <img class="produto__foto" src="assets/img/tenis-manobra-480.webp"
+                   srcset="assets/img/tenis-manobra-480.webp 480w, assets/img/tenis-manobra-960.webp 960w"
+                   sizes="(min-width: 1024px) 282px, (min-width: 768px) 45vw, 90vw"
+                   width="480" height="600" loading="lazy"
+                   alt="Tênis de cano baixo verde-oliva em cima de um skate laranja">
+              <div class="produto__info">
+                <p class="produto__colecao">New Normal</p>
+                <h3 class="produto__nome">Tênis Manobra</h3>
+                <p class="produto__detalhe">Sola vulcanizada, cano baixo.</p>
+                <div class="produto__rodape">
+                  <p class="produto__preco">R$ 349</p>
+                  <button class="botao botao--roxo" type="button" data-ver-peca>Ver peça<span class="visualmente-oculto">: Tênis Manobra</span></button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="produto" data-produto="moletom-pico" data-nome="Moletom Pico" data-preco="229"
+                     data-detalhe="Algodão pesado (420 g), capuz duplo e bolso canguru. Tamanhos do P ao GG.">
+              <img class="produto__foto" src="assets/img/moletom-pico-480.webp"
+                   srcset="assets/img/moletom-pico-480.webp 480w, assets/img/moletom-pico-960.webp 960w"
+                   sizes="(min-width: 1024px) 282px, (min-width: 768px) 45vw, 90vw"
+                   width="480" height="600" loading="lazy"
+                   alt="Homem de gorro preto e casaco bege segurando um skate">
+              <div class="produto__info">
+                <p class="produto__colecao">New Normal</p>
+                <h3 class="produto__nome">Moletom Pico</h3>
+                <p class="produto__detalhe">Algodão pesado, capuz duplo.</p>
+                <div class="produto__rodape">
+                  <p class="produto__preco">R$ 229</p>
+                  <button class="botao botao--roxo" type="button" data-ver-peca>Ver peça<span class="visualmente-oculto">: Moletom Pico</span></button>
+                </div>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="produto" data-produto="calca-larga" data-nome="Calça Larga" data-preco="199"
+                     data-detalhe="Sarja de algodão, modelagem larga e joelho com reforço duplo. Tamanhos do 36 ao 46.">
+              <img class="produto__foto" src="assets/img/calca-larga-480.webp"
+                   srcset="assets/img/calca-larga-480.webp 480w, assets/img/calca-larga-960.webp 960w"
+                   sizes="(min-width: 1024px) 282px, (min-width: 768px) 45vw, 90vw"
+                   width="480" height="600" loading="lazy"
+                   alt="Skatista de jaqueta jeans sentado na borda de uma pista com grafite">
+              <div class="produto__info">
+                <p class="produto__colecao">New Normal</p>
+                <h3 class="produto__nome">Calça Larga</h3>
+                <p class="produto__detalhe">Sarja, joelho reforçado.</p>
+                <div class="produto__rodape">
+                  <p class="produto__preco">R$ 199</p>
+                  <button class="botao botao--roxo" type="button" data-ver-peca>Ver peça<span class="visualmente-oculto">: Calça Larga</span></button>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Manifesto -->
+    <section class="manifesto" id="sobre" aria-labelledby="manifesto-titulo">
+      <div class="container">
+        <p class="sobretitulo sobretitulo--laranja">Feito no pico</p>
+        <h2 class="manifesto__titulo" id="manifesto-titulo">A gente testa cada peça na rua antes de vender.</h2>
+      </div>
+    </section>
+
+    <!-- Lookbook -->
+    <section class="lookbook" id="lookbook" aria-labelledby="lookbook-titulo">
+      <div class="container">
+        <h2 class="secao__titulo" id="lookbook-titulo">Lookbook</h2>
+        <ul class="lookbook__grade">
+          <li><img src="assets/img/look-1-480.webp" width="480" height="640" loading="lazy" alt="Criança de gorro e roupa branca agachada em cima de um skate na rua"></li>
+          <li><img src="assets/img/look-2-480.webp" width="480" height="640" loading="lazy" alt="Mulher de chapéu branco sentada com um skate, em frente a um letreiro de neon"></li>
+          <li><img src="assets/img/look-3-480.webp" width="480" height="640" loading="lazy" alt="Foto em preto e branco de um skatista no ar sobre uma rampa"></li>
+          <li><img src="assets/img/look-4-480.webp" width="480" height="640" loading="lazy" alt="Pessoa de jaqueta vermelha em frente a um muro grafitado"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="depoimentos" aria-labelledby="depoimentos-titulo">
+      <div class="container">
+        <h2 class="secao__titulo" id="depoimentos-titulo">O que eles pensam</h2>
+        <ul class="depoimentos__lista">
+          <li class="depoimento">
+            <p class="depoimento__nota"><span aria-hidden="true">★★★★★</span> <span class="visualmente-oculto">Nota</span> 5,0</p>
+            <blockquote>“O shape aguentou três meses de escada sem rachar.”</blockquote>
+            <p class="depoimento__autor">Cliente A · 19 anos</p>
+          </li>
+          <li class="depoimento">
+            <p class="depoimento__nota"><span aria-hidden="true">★★★★★</span> <span class="visualmente-oculto">Nota</span> 5,0</p>
+            <blockquote>“Calça larga que não rasga no joelho. Finalmente.”</blockquote>
+            <p class="depoimento__autor">Cliente B · 23 anos</p>
+          </li>
+          <li class="depoimento">
+            <p class="depoimento__nota"><span aria-hidden="true">★★★★★</span> <span class="visualmente-oculto">Nota</span> 5,0</p>
+            <blockquote>“Comprei pelo celular em dois minutos.”</blockquote>
+            <p class="depoimento__autor">Cliente C · 17 anos</p>
+          </li>
+        </ul>
+        <p class="nota-rodape">Depoimentos fictícios (projeto de estudo).</p>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="contato" aria-labelledby="newsletter-titulo">
+      <div class="container newsletter__grade">
+        <div>
+          <h2 class="secao__titulo" id="newsletter-titulo">Drop novo primeiro pra você</h2>
+          <p>Um e-mail por drop. Nada mais.</p>
+        </div>
+
+        <form class="newsletter__form" novalidate data-form-newsletter>
+          <div class="campo" data-estado="padrao">
+            <label class="campo__rotulo" for="email">Seu e-mail</label>
+            <input class="campo__entrada" id="email" name="email" type="email" autocomplete="email"
+                   placeholder="voce@email.com" aria-describedby="email-ajuda" required>
+            <p class="campo__ajuda" id="email-ajuda" aria-live="polite">Só novidades. Sem spam.</p>
+          </div>
+          <button class="botao botao--escuro botao--largo" type="submit">Quero saber</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__grade">
+      <p class="logo logo--pequeno">Benjor</p>
+      <ul class="rodape__links">
+        <li><a href="#">Política de privacidade</a></li>
+        <li><a href="#">Trocas</a></li>
+        <li><a href="#">Acessibilidade</a></li>
+      </ul>
+      <p>Projeto autoral de estudo · 2025–2026 · fotos: Pexels</p>
+    </div>
+  </footer>
+
+  <!-- Detalhe da peça -->
+  <dialog class="modal" data-modal-peca aria-labelledby="peca-nome">
+    <form method="dialog" class="modal__fechar-form">
+      <button class="modal__fechar" type="submit" aria-label="Fechar">×</button>
+    </form>
+    <img class="modal__foto" src="" alt="" width="480" height="600" data-peca-foto>
+    <div class="modal__info">
+      <p class="produto__colecao">New Normal</p>
+      <h2 class="produto__nome" id="peca-nome" data-peca-nome></h2>
+      <p data-peca-detalhe></p>
+      <p class="produto__preco" data-peca-preco></p>
+      <button class="botao botao--escuro botao--largo" type="button" data-adicionar>Adicionar à sacola</button>
+    </div>
+  </dialog>
+
+  <!-- Sacola -->
+  <dialog class="modal modal--lateral" data-modal-sacola aria-labelledby="sacola-titulo">
+    <form method="dialog" class="modal__fechar-form">
+      <button class="modal__fechar" type="submit" aria-label="Fechar sacola">×</button>
+    </form>
+    <h2 class="secao__titulo secao__titulo--pequeno" id="sacola-titulo">Sua sacola</h2>
+    <ul class="sacola__itens" data-sacola-itens></ul>
+    <p class="sacola__vazia" data-sacola-vazia>Sua sacola está vazia. <a href="#colecao" data-fechar-e-ir>Ver a coleção</a></p>
+    <p class="sacola__total" data-sacola-total hidden>Total: <strong data-sacola-valor></strong></p>
+  </dialog>
+
+  <p class="visualmente-oculto" role="status" aria-live="polite" data-anuncio></p>
 </body>
 </html>
